@@ -1,7 +1,7 @@
 /****************************************************************************************
 Program: BMI Calculator 
-Programer Name: Talha Tallat (S00180011)
-Program Description: Calculates a BMI of a person when user enters their weight and height
+Programmer Name: Talha Tallat (S00180011)
+Program Description: Calculates a person's BMI when the user enters their weight and height
 ******************************************************************************************/
 
 #include <stdio.h>
@@ -54,15 +54,7 @@ int main(void) {
     else{
          printf("bmi:%f /nyour bmi is at an overweight level/n",bmi);
     }
-    
-    
-
-    
-    
  
     system("pause");
     return 0;  
 }
-
-
-
